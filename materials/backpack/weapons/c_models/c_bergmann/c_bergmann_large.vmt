@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+	"$baseTexture" "backpack/weapons/c_models/c_bergmann/c_bergmann_large"
+	"$translucent" 1
+	$vertexcolor 1
+}

@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture"	"console\models/buildables/biteleporter/teleporter_blueprint_exit"
+	"$surfaceprop"	"no_decal"
+}

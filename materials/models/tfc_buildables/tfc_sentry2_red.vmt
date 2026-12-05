@@ -1,0 +1,15 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/tfc_buildables/tfc_sentry2_red"
+//	"$bumpmap" "models/tfc_buildables/tfc_sentry2_normal"
+	"$phong" "1"
+	"$nodecal" "1"
+	"$phongboost" "0"
+	"$phongexponent" "15"
+	"$lightwarptexture" "models\buildables\sentry1\Sentry1_lightwarp"
+	"$phongfresnelranges"	"[.5 1.5 5]"
+
+	"$rimlight" "1"		
+	"$rimlightexponent" "15"				
+	"$rimlightboost" "1"
+}

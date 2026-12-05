@@ -1,0 +1,15 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/tfc_buildables/chrome"
+	"$surfaceprop" "metal"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[ 1 1 1 ]"
+	"$envmapcontrast" 1
+	"$envmapsaturation" 0.2
+	"$selfillum" 0
+	"$model" 1
+	"$HalfLambert" 1
+}
+
+
+

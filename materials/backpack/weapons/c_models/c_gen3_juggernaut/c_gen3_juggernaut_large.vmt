@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+	"$baseTexture" "backpack/weapons/c_models/c_gen3_juggernaut/c_gen3_juggernaut_large"
+	"$translucent" 1
+	$vertexcolor 1
+}

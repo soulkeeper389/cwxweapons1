@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+	"$baseTexture" "backpack/weapons/c_models/c_missile_pod_launcher/c_missile_pod_launcher_large"
+	"$translucent" 1
+	$vertexcolor 1
+}

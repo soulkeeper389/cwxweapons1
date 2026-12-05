@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+	"$baseTexture" "backpack/weapons/c_models/c_medieval_backpack/c_medieval_backpack_large"
+	"$translucent" 1
+	$vertexcolor 1
+}

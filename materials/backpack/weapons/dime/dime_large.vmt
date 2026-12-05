@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+	"$baseTexture" "backpack\weapons\Dime\dime_large"
+	$translucent 1
+	$vertexcolor 1
+}

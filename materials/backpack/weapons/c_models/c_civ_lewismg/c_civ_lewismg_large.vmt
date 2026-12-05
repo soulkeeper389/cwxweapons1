@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+	"$baseTexture" "backpack/weapons/c_models/c_civ_lewismg/c_civ_lewismg_large"
+	"$translucent" 1
+	$vertexcolor 1
+}

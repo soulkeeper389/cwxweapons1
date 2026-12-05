@@ -1,0 +1,8 @@
+"UnlitGeneric"
+{
+	"$basetexture"	"console\models/buildables/biteleporter/tp_direction1"
+	"$surfaceprop"	"no_decal"
+	"$additive"	1
+	"$model"		1
+	"$nocull"		1
+}

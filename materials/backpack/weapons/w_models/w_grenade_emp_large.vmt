@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+	"$baseTexture" "backpack\weapons\w_models\w_grenade_emp_large"
+	$translucent 1
+	$vertexcolor 1
+}

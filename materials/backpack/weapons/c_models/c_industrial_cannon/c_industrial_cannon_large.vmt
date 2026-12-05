@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+	"$baseTexture" "backpack/weapons/c_models/c_industrial_cannon/c_industrial_cannon_large"
+	"$translucent" 1
+	$vertexcolor 1
+}

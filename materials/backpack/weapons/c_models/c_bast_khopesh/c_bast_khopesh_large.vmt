@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+	"$baseTexture" "backpack/weapons/c_models/c_bast_khopesh/c_bast_khopesh_large"
+	"$translucent" 1
+	$vertexcolor 1
+}
